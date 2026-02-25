@@ -1,6 +1,7 @@
-function calculate() {
-    let a = Number(document.getElementById("bill-amount").value);
-    let b = Number(document.getElementById("percentage").value);
-    let tip = (a*b) / 100;
-    result.textContent = `Tip Amount: ${tip}`;
+function calc() {
+    const billValue = document.getElementById("bill").value;
+    const tipValue = document.getElementById("tip").value;
+    const totalSpan = document.getElementById("total");
+    const result = billValue * (1 + tipValue / 100);
+    totalSpan.textContent = result.toFixed(2);
 }
